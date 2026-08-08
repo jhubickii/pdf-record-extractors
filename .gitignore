@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated extraction artifacts
+*_audit_workbook.xlsx
+*_clean_submission_format.xlsx
+ocr_cache/
+
+# Local source material
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
