@@ -17,3 +17,17 @@ The scripts use Python 3 with [PyMuPDF](https://pymupdf.readthedocs.io/) and `op
 ## Data handling
 
 Do not add sensitive source PDFs, generated audit workbooks, site locations, credentials, or client data to this repository. Review generated outputs before sharing them publicly.
+
+## Synthetic example outputs
+
+The `examples/` folder contains small, fictional final-output workbooks that mirror the column layouts written by the three scripts. Every site name, identifier, coordinate, field number, and data value is invented for demonstration purposes; these files contain no real project data.
+
+| Extractor | Synthetic final output | Visual preview |
+| --- | --- | --- |
+| HCPI | [Download workbook](examples/hcpi_synthetic_final_output.xlsx) | [View preview](examples/previews/hcpi_synthetic_final_output.png) |
+| LA | [Download workbook](examples/la_synthetic_final_output.xlsx) | [View preview](examples/previews/la_synthetic_final_output.png) |
+| SR | [Download workbook](examples/sr_synthetic_final_output.xlsx) | [View preview](examples/previews/sr_synthetic_final_output.png) |
+
+Representative HCPI output preview:
+
+![Synthetic HCPI final output preview](examples/previews/hcpi_synthetic_final_output.png)

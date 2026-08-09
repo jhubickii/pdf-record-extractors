@@ -15,3 +15,6 @@ ocr_cache/
 *.docx
 *.xls
 *.xlsx
+
+# Explicitly allow the small, fictional demonstration workbooks in examples/.
+!examples/*.xlsx
