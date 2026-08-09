@@ -10,6 +10,8 @@ Each script reads PDF records, extracts key site fields, flags missing or confli
 - `extract_all_la_redacted.py`
 - `extract_all_sr_redacted.py`
 
+I also built three supporting scripts for the LA workflow. I left them out of this repository to keep the public sample focused on the three main extractors.
+
 ## Examples
 
 The `examples/` folder contains fictional final-output workbooks for each extractor. Every site name, ID, and coordinate is invented; no real project data is included.
